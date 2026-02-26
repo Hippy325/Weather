@@ -1,0 +1,33 @@
+{
+  "originHash" : "862c89a0d6101630f4abaa53f3ec39ff2e3324605a55b36bb6a0f4008bb3f82d",
+  "pins" : [
+    {
+      "identity" : "ditranquillity",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ivlevAstef/DITranquillity",
+      "state" : {
+        "revision" : "17ea2e1719309b084df66bca6dc04613be53a10b",
+        "version" : "5.0.0"
+      }
+    },
+    {
+      "identity" : "kingfisher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/onevcat/Kingfisher",
+      "state" : {
+        "revision" : "e227df15448d2ad1a5d4e4c49722a71c68f9058a",
+        "version" : "8.7.0"
+      }
+    },
+    {
+      "identity" : "swiftlazy",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ivlevAstef/SwiftLazy.git",
+      "state" : {
+        "revision" : "1d1cfb4c8552fa2d2bf83cabc99ac9e60171d874",
+        "version" : "1.6.1"
+      }
+    }
+  ],
+  "version" : 3
+}
